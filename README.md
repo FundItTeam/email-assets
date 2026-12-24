@@ -2,8 +2,12 @@
 
 Images used in FundIt emails and email signatures. This repository is public so the images load for email recipients.
 
-- `rohan-gupta-card.png`
-- `james-celli-card.png`
-- `contact-us.png`
+Served at `https://funditteam.github.io/email-assets/<file>`:
 
-Served at `https://funditteam.github.io/email-assets/<file>`. The originals live in the private FundIt repository under `brand/business-cards/`.
+- `signatures.html`: copy-and-paste email signatures
+- `james-celli-card.png`, `rohan-gupta-card.png`: one card each, sized for an email body
+- `james-celli-signature.png`, `rohan-gupta-signature.png`: signature strips as images
+- `contact-us.png`: both cards
+- `fundit-mark.png`: the mark used in the signatures
+
+The images are built in the private FundIt repository (`brand/business-cards/src`).
